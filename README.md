@@ -93,10 +93,10 @@
         <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square" alt="C++17" />
         <img src="https://img.shields.io/badge/MySQL-8-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL 8" />
         <img src="https://img.shields.io/github/actions/workflow/status/genius-pei/oj-vibe_coding/ci.yml?style=flat-square&label=CI" alt="CI" />
-        <img src="https://img.shields.io/website?url=http%3A%2F%2F122.51.84.172&style=flat-square&label=demo&up_message=online&down_message=offline&up_color=2ea44f" alt="demo status" />
+        <img src="https://img.shields.io/website?url=https%3A%2F%2Famended-schools-personals-bloggers.trycloudflare.com&style=flat-square&label=demo&up_message=online&down_message=offline&up_color=2ea44f" alt="demo status" />
       </a>
       <br />
-      <sub><code>setrlimit</code> 三重沙箱 · 8 路 worker · 六种判定 → <a href="http://122.51.84.172"><b>在线演示</b></a></sub>
+      <sub><code>setrlimit</code> 三重沙箱 · 8 路 worker · 六种判定 → <a href="https://amended-schools-personals-bloggers.trycloudflare.com"><b>在线演示</b></a></sub>
       <br />
       <sub>AC / WA / TLE / MLE / CE / RE</sub>
       <br />
