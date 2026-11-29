@@ -85,13 +85,14 @@
       <br />
       <sub>双缓冲异步落盘 · 1093 行零依赖 · <b>189 万条/秒</b>，比同步快 5×</sub>
       <br />
-      <sub><a href="https://github.com/genius-pei/journal-test/releases/tag/v1.0.1">v1.0.1 Release</a></sub>
+      <sub>CMake target / <code>find_package</code> · <a href="https://github.com/genius-pei/journal-test/releases/tag/v1.0.1">v1.0.1 Release</a></sub>
     </td>
     <td align="center" width="50%">
       <p><b><a href="https://github.com/genius-pei/oj-vibe_coding">MiniOJ</a></b> — 在线判题系统</p>
       <a href="https://github.com/genius-pei/oj-vibe_coding">
         <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square" alt="C++17" />
         <img src="https://img.shields.io/badge/MySQL-8-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL 8" />
+        <img src="https://img.shields.io/github/actions/workflow/status/genius-pei/oj-vibe_coding/ci.yml?style=flat-square&label=CI" alt="CI" />
         <img src="https://img.shields.io/website?url=http%3A%2F%2F122.51.84.172&style=flat-square&label=demo&up_message=online&down_message=offline&up_color=2ea44f" alt="demo status" />
       </a>
       <br />
@@ -111,6 +112,7 @@
         <img src="https://img.shields.io/badge/hash--table-%E5%BC%80%E6%94%BE%E5%AE%9A%E5%9D%80-00599C?style=flat-square" alt="hash" />
         <img src="https://img.shields.io/badge/8%20sorts-%E4%B8%83%E5%A4%A7%E6%8E%92%E5%BA%8F-7FB3D5?style=flat-square" alt="sorts" />
         <img src="https://img.shields.io/badge/mini%20shell-89%20lines-7FB3D5?style=flat-square" alt="shell" />
+        <img src="https://img.shields.io/github/actions/workflow/status/genius-pei/cpp-practice/syntax.yml?style=flat-square&label=47%20files" alt="syntax CI" />
       </a>
     </td>
   </tr>
@@ -164,7 +166,7 @@
 </p>
 
 <p align="center">
-  <sub>目前：journal 已发布 v1.0.1（补齐 benchmark 数据），在给 fmt 的格式化层提第一个上游 issue。</sub>
+  <sub>目前：journal 已发布 v1.0.1（补齐 benchmark 数据）；三个仓库都接了 CI —— journal 跑回归与 benchmark 校验，cpp-practice 逐个文件编译，MiniOJ 构建后端并跑单测。</sub>
 </p>
 
 <!-- ================= Footer Wave ================= -->
