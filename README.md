@@ -85,7 +85,7 @@
       <br />
       <sub>双缓冲异步落盘 · 1093 行零依赖 · <b>189 万条/秒</b>，比同步快 5×</sub>
       <br />
-      <sub>CMake target / <code>find_package</code> · <a href="https://github.com/genius-pei/journal-test/releases/tag/v1.0.1">v1.0.1 Release</a></sub>
+      <sub>CMake target / <code>find_package</code> · <a href="https://github.com/genius-pei/journal-test/releases/tag/v1.0.1">v1.0.1 Release</a> · <a href="https://genius-pei.github.io/journal-test/">文档站</a></sub>
     </td>
     <td align="center" width="50%">
       <p><b><a href="https://github.com/genius-pei/oj-vibe_coding">MiniOJ</a></b> — 在线判题系统</p>
